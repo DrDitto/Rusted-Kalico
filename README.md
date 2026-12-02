@@ -8,7 +8,7 @@
 
 ## Vision & Architecture
 
-Traditional firmware architectures suffer from interpreter overhead, garbage collection pauses, and non-deterministic scheduling. **Rested-Kalico** eliminates Python from the control path entirely, leveraging Linux kernel real-time capabilities to achieve deterministic, low-jitter motion execution:
+Traditional firmware architectures suffer from interpreter overhead, garbage collection pauses, and non-deterministic scheduling. **Rusted-Kalico** eliminates Python from the control path entirely, leveraging Linux kernel real-time capabilities to achieve deterministic, low-jitter motion execution:
 
 - **100% Rust Userspace:** Eliminates Python runtime overhead and legacy C bindings in favor of memory-safe, zero-cost abstractions.
 - **CPU Isolation & Affinity:** Designed to pin real-time motion planning and hardware I/O loops to dedicated isolated cores (`isolcpus`, `nohz_full`, `rcu_nocbs`), keeping housekeeping and network workloads separate.
