@@ -4,7 +4,7 @@
 
 # Welcome to the Rested-Kalico project!
 
-This is a community-maintained fork of the [Klipper](https://github.com/Klipper3d/klipper) firmware.
+This is a community-maintained fork of the https://github.com/KalicoCrew/kalico firmware.
 
 The goal is to implemente a python free impementation of a modem firmware that, uses cpu insoltationm cpu afinity and all pre-empt features of the Linux kernel in order to supply modern implementation of CNC+3dPrinter Firmware.
 
