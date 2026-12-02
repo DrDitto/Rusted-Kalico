@@ -4,7 +4,7 @@
 
 # Welcome to the Rusted-Kalico Project!
 
-**Rested-Kalico** is a clean-slate, Python-free implementation inspired by [Kalico](https://github.com/KalicoCrew/kalico), built from the ground up in **Rust** for modern CNC and 3D printer control.
+**Rusted-Kalico** is a clean-slate, Python-free implementation inspired by [Kalico](https://github.com/KalicoCrew/kalico), built from the ground up in **Rust** for modern CNC and 3D printer control.
 
 ## Vision & Architecture
 
